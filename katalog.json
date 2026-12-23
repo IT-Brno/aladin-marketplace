@@ -50,14 +50,14 @@
     {
       "id": "claude",
       "name": "Claude",
-      "description": "Vzhled a rozložení jako claude.ai: panel na celou výšku s názvem nahoře, chat bez bublin u odpovědí patkovým písmem, pole na psaní uprostřed a terakotový akcent. Neutrální šedá ve tmě, bílá ve dne.",
+      "description": "Vzhled a rozložení jako claude.ai: teplá tmavá a papírově světlá, odpovědi patkovým písmem Source Serif, všechno v zaoblených kontejnerech s mezerami a jediná barva navíc, terakotová.",
       "author": "Aladin",
-      "version": "1.0.2",
+      "version": "3.2.0",
       "nahled": [
-        "#191919",
-        "#1f1f1f",
+        "#242321",
+        "#171615",
         "#d97757",
-        "#ffffff"
+        "#faf9f5"
       ],
       "path": "motivy/claude"
     },
