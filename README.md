@@ -1,6 +1,17 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B7285,100:14161A&height=210&section=header&text=Paluba%20Market&fontSize=48&fontAlignY=38&fontColor=ffffff&desc=Dopl%C5%88ky%20pro%20Aladina&descAlignY=60&descSize=16&animation=fadeIn" alt="Paluba Market" width="100%"/>
+</p>
+
 # Paluba Market
 
-Katalog rozšíření pro appku **Paluba** (dřív Claude Code Hub). Appka ho čte
+> Katalog pluginů, motivů a skillů, které se v Aladinovi instalují jedním klikem.
+
+📂 **Kolekce:** IT Brno  
+👤 **Autor:** [@jurapascal](https://github.com/jurapascal)
+
+---
+
+Katalog rozšíření pro aplikaci [Aladin](https://github.com/IT-Brno/aladin), dřív Paluba a Claude Code Hub. Appka ho čte
 v *Nastavení → Napojení a pluginy → Paluba Market* a odtud se položky
 instalují jedním klikem.
 
